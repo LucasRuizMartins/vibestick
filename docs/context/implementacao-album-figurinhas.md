@@ -21,7 +21,7 @@
 
 ---
 
-### Dia 1 — Setup do projeto
+### [x] Dia 1 — Setup do projeto 
 
 **Tarefas:**
 
@@ -51,7 +51,7 @@
 
 ---
 
-### Dia 2 — Schema do banco de dados
+### [x] Dia 2 — Schema do banco de dados
 
 **Tarefas:**
 
