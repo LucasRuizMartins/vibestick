@@ -1,0 +1,1 @@
+-- Placeholder for supabase/migrations/002_rls_policies.sql

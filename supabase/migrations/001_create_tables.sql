@@ -1,0 +1,1 @@
+-- Placeholder for supabase/migrations/001_create_tables.sql

@@ -1,0 +1,1 @@
+-- Placeholder for supabase/seed/seed.sql

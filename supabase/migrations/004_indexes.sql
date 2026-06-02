@@ -1,0 +1,1 @@
+-- Placeholder for supabase/migrations/004_indexes.sql
