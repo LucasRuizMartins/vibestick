@@ -225,3 +225,7 @@ app/ → presentation/ → stores/ → application/ → domain/
   - `domain` importar de qualquer outra pasta/camada.
   - `application` importar de `infrastructure` (use injeção de dependência via `ports`).
   - `presentation` (Componentes React) importar diretamente de repositórios.
+
+
+
+  
